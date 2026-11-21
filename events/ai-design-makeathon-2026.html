@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIG AI Design Makeathon 2026 — FIG Studio Event Recap</title>
+<meta name="description" content="340 participants, 76 submissions and 10 winning projects: five days of building AI products, films and brands online, then a Winners Demo and panel in San Francisco.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FIG AI Design Makeathon 2026 — FIG Studio Event Recap">
+<meta property="og:description" content="340 participants, 76 submissions and 10 winning projects: five days of building AI products, films and brands online, then a Winners Demo and panel in San Francisco.">
+<meta property="og:url" content="https://figstudio.vc/events/ai-design-makeathon-2026">
+<meta property="og:image" content="https://figstudio.vc/events/ai-design-makeathon-2026/img/hero.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon-v2.png?v=5" type="image/png" sizes="128x128">
+<link rel="icon" href="../favicon.svg?v=6" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon-v2.png?v=5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/events.css">
+<style>
+:root{
+  --paper:#FFFFFF;          /* white */
+  --paper-2:#F6F6F3;        /* light neutral band */
+  --ink:#1f2023;            /* near-black text */
+  --ink-soft:#525356;       /* muted gray text */
+  --line:rgba(31,32,35,.14);
+  --sans:'Inter',-apple-system,sans-serif;
+
+  /* ---- New design system (redesign) ---- */
+  --white:#FAF9F4;                 /* warm cream page ground */
+  --white-tint:#F6F6F3;            /* light neutral band */
+  --accent-blue:#8E99F7;           /* periwinkle accent */
+  --accent-blue-deep:#374AF1;      /* hover/interaction state */
+  --brown:#d7d8db;                 /* card material */
+  --brown-deep:#c0c1c4;            /* card hover */
+
+  /* Theme tokens. Defaults are "light"; add class="theme-dark" to a
+     section to flip background, text and card colors together. */
+  --surface:var(--white);
+  --on-surface:var(--ink);
+  --on-surface-muted:var(--ink-soft);
+  --divider:var(--line);
+  --card-bg:var(--ink);
+  --on-card:var(--white);
+  --on-card-muted:rgba(231,232,235,.75);
+  --card-divider:rgba(255,255,255,.18);
+  --card-bg-hover:#28292c;
+
+  --display:'Sora',-apple-system,sans-serif;
+
+  /* Type scale */
+  --fs-hero:clamp(34px,5.2vw,58px);
+  --fs-h2:clamp(32px,4vw,48px);
+  --fs-h3-lg:26px;
+  --fs-h3:22px;
+  --fs-statement-lg:clamp(30px,3.8vw,44px);
+  --fs-statement-sm:clamp(22px,2.6vw,32px);
+  --fs-lede:19px;
+  --fs-body:17px;
+  --fs-body-sm:15px;
+  --fs-ui:14px;
+  --fs-label:13px;
+  --fs-micro:12px;
+
+  /* Spacing scale */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px;
+  --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px; --sp-10:128px;
+
+  --nav-h:76px;
+  --radius-sm:6px;
+  --radius-md:10px;
+  --maxw:1320px;
+}
+:root{
+  /* report-only aliases onto the site tokens above */
+  --blue:var(--accent-blue);
+  --paper:var(--white);
+  --muted:rgba(231,232,235,.75);
+  --rline:rgba(231,232,235,.18);
+  --pad:clamp(24px,6vw,100px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 14px)}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+button,a,input{font:inherit}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer}
+button:disabled{cursor:wait}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:6px}
+button{color:inherit}
+img{display:block;width:100%}
+figure,h1,h2,h3,p{margin:0}
+p{font-size:1.0625rem;line-height:1.65}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;font-family:var(--display)}
+::selection{background:var(--blue);color:var(--ink)}
+.wrap{max-width:1600px;margin:auto;padding-left:var(--pad);padding-right:var(--pad)}
+.mono{font-family:var(--sans);font-size:.75rem;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.eyebrow{display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:'';width:26px;height:1px;background:currentColor}
+.section-label{display:flex;justify-content:space-between;border-top:1px solid var(--rline);padding-top:18px;margin-bottom:58px}
+.section-label span:last-child{color:var(--muted)}
+.pad-y{padding-top:110px;padding-bottom:110px}
+/* Arrow: one shape everywhere (thick square-ended shaft, 45-degree head). It is a mask, so it takes the text colour;
+   the direction modifiers rotate the same shape, and use the `rotate` property so hover translations still work. */
+.arrow{display:inline-block;flex:none;width:1.3em;height:1.3em;vertical-align:-.3em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 342 342'%3E%3Cpolygon points='277,170 168,62 148,82 221,155 60,155 60,185 221,185 148,258 168,278'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 342 342'%3E%3Cpolygon points='277,170 168,62 148,82 221,155 60,155 60,185 221,185 148,258 168,278'/%3E%3C/svg%3E") center/contain no-repeat}
+.arrow--ne{rotate:-45deg}
+.arrow--down{rotate:90deg}
+.arrow--up{rotate:-90deg}
+.skip{position:fixed;top:-100px;background:var(--blue);padding:12px;z-index:100;color:var(--ink)}
+.skip:focus{top:8px}
+.hero{position:relative;overflow:hidden;padding-top:0;isolation:isolate;min-height:max(720px,calc(100svh - var(--nav-h)))}
+.hero-image{position:absolute;z-index:-3;inset:0 0 0 auto;width:72%;height:100%;object-fit:cover;object-position:80% center;opacity:.73;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000003 45%);mask-image:linear-gradient(90deg,transparent 0,#000003 45%)}
+.hero:after{content:'';position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#1f2023 4%,#1f2023d9 33%,#1f202315 85%),linear-gradient(0deg,#1f2023 1%,transparent 35%)}
+.hero-glow{position:absolute;z-index:-1;inset:-20% -40% 0 45%;background:radial-gradient(ellipse at center,#8e99f726,transparent 63%);animation:ambient 14s ease-in-out infinite alternate;pointer-events:none}
+.hero-inner{padding-top:64px;position:relative}
+.hero-top{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-bottom:58px}
+.hero-top .location{text-align:left;color:#d9dadd;margin-top:14px}
+.hero-meta{margin-top:0;margin-bottom:0}
+.hero-meta .eyebrow:before{display:none}
+.hero h1{font-size:clamp(3.48rem,8.33vw,9.01rem);line-height:.94;letter-spacing:-.03em;max-width:680px}
+.hero h1 .outline{color:var(--blue)}
+.hero-bottom{margin-top:44px;display:flex;justify-content:space-between;align-items:flex-end;gap:36px;padding-bottom:62px}
+.hero-summary{width:100%;max-width:600px}
+.hero-summary p{color:#c6c7ca;font-size:1.0625rem}
+.text-link{display:inline-flex;align-items:center;gap:12px;padding:16px 0 9px;border-bottom:1px solid #e7e8eb66;margin-top:22px;font-size:.9375rem;transition:gap .3s}
+.text-link:hover{gap:16px}
+.hero-lockup{width:clamp(95px,9.5vw,130px);height:auto;object-fit:contain;filter:drop-shadow(0 5px 24px #0009)}
+.hero-issue{display:flex;align-items:center;gap:18px}
+.hero-issue b{font-size:3.7rem;line-height:1;font-weight:400;letter-spacing:-.03em;font-family:var(--display)}
+.hero-issue span{max-width:90px;color:#d6d7da}
+.metrics{background:var(--paper);color:var(--ink)}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr 1fr;padding-top:55px;padding-bottom:55px}
+.metric{padding:0 35px;border-left:1px solid #1f20232b}
+.metric:first-child{border-left:0;padding-left:0}
+.metric-num{font-size:clamp(4.08rem,7.22vw,7.22rem);letter-spacing:-.03em;line-height:1.04;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;font-family:var(--display)}
+.approx{font-size:.52em;vertical-align:top;display:inline-block;padding-top:.18em;letter-spacing:-.03em}
+.metric-title{display:block;margin-top:15px;font-size:1.0625rem}
+.metric small{display:block;color:#656669;font-size:.8125rem;margin-top:7px;line-height:1.5;max-width:260px}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start}
+.section-title{font-size:clamp(2.38rem,4.84vw,4.76rem);line-height:1.02}
+.intro-copy{padding-top:10px}
+.intro-copy p{color:#c1c2c5;max-width:475px}
+.intro-copy p+p{margin-top:18px}
+.inline-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.inline-chips span{font-size:.75rem;border:1px solid #e7e8eb30;padding:8px 11px;color:#d4d5d8}
+.story-photos{display:grid;grid-template-columns:1.3fr .7fr;gap:26px;margin-top:62px;align-items:start}
+.shot{position:relative;border:0;background:none;padding:0;text-align:left;overflow:hidden;display:block;width:100%}
+.shot img{height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.shot:hover img{transform:scale(1.035)}
+.shot:after{content:'';position:absolute;bottom:16px;right:16px;width:36px;height:36px;background:#1f2023b3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 342 342'%3E%3Cpolygon fill='%23faf9f4' transform='rotate(-45 171 171)' points='277,170 168,62 148,82 221,155 60,155 60,185 221,185 148,258 168,278'/%3E%3C/svg%3E") center/22px no-repeat;backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.shot:hover:after,.shot:focus-visible:after{opacity:1}
+.wide-shot{aspect-ratio:16/10}
+.portrait-shot{aspect-ratio:5/4}
+.small-photo{margin-top:86px}
+.caption{display:flex;justify-content:space-between;gap:15px;padding-top:15px;color:#b7b8bb;font-size:.8125rem;line-height:1.5}
+.caption b{color:#e5e6e9;font-weight:400}
+.figure-no{color:var(--blue);font-family:var(--sans);font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:.1em}
+.project-section{background:#f6f6f3;color:var(--ink)}
+.project-section .section-label{border-color:#1f202333}
+.project-section .section-label span:last-child{color:#6a6b6e}
+.project-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:55px}
+.project-head p{max-width:330px;color:#67686b;font-size:1rem}
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.project{border-top:2px solid #1b1c1f;min-width:0}
+.project-top{display:flex;justify-content:space-between;gap:20px;padding:19px 0}
+.project-top .rank{color:#5d5e61}
+.project-image{position:relative;aspect-ratio:16/9;overflow:hidden;background:#212225;color:#dcdde0}
+.project-kicker{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+/* The badge is sized from its cover, not from the viewport: --b is a share of the cover's width (clamped so the
+   text stays legible), and every measurement below is a multiple of --u, one hundredth of --b. */
+.project-image{container-type:inline-size}
+.winner-badge{--b:clamp(62px,16cqw,100px);--u:calc(var(--b) / 100);position:absolute;top:calc(14 * var(--u));right:calc(14 * var(--u));z-index:2;width:var(--b);overflow:hidden;border:1px solid #e7e8ebb3;border-radius:calc(9 * var(--u)) calc(9 * var(--u)) calc(44 * var(--u)) calc(44 * var(--u));background:linear-gradient(125deg,#c0c9e6 0%,#e9e4f1 25%,#b7dcf1 48%,#e9e4ef 70%,#a0afd6 100%);color:#131725;text-align:center;box-shadow:0 5px 18px #0005;pointer-events:none;isolation:isolate}
+.winner-badge:after{content:"";position:absolute;inset:calc(3 * var(--u));border:1px solid #22283d55;border-radius:calc(6 * var(--u)) calc(6 * var(--u)) calc(40 * var(--u)) calc(40 * var(--u));pointer-events:none}
+.winner-badge-header{display:block;background:#171b27;color:#f5f5fa;padding:calc(10 * var(--u)) calc(4 * var(--u)) calc(8 * var(--u));font-size:calc(9 * var(--u));font-weight:700;letter-spacing:.13em;line-height:1.1}
+.winner-badge-body{display:flex;flex-direction:column;align-items:center;padding:calc(9 * var(--u)) calc(6 * var(--u)) calc(17 * var(--u));gap:calc(5 * var(--u))}
+.winner-badge-symbol{font-size:calc(21 * var(--u));line-height:1;color:#444d75}
+.winner-badge-label{display:block;width:90%;border-top:1px solid #242b4755;padding-top:calc(6 * var(--u));font-size:calc(16 * var(--u));font-weight:900;letter-spacing:.02em;line-height:1.12}
+/* On a narrow cover the "FIG HACKATHON" band would render at ~5px, unreadable, so drop it and shrink the shield
+   so it stops covering the screenshot. */
+@container (max-width:420px){
+  .winner-badge{--b:clamp(50px,15cqw,60px)}
+  .winner-badge-header{display:none}
+  .winner-badge-body{padding-top:calc(9 * var(--u))}
+}
+.project-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#17181b}
+.project-body{padding:27px 0 32px}
+.project-body h3{font-size:2.55rem;margin:8px 0 12px}
+.project-description{font-size:1rem;line-height:1.6;color:#67686b;min-height:52px;max-width:470px}
+.project-foot{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-top:26px}
+.project-foot .project-link{position:relative;flex:none;font-size:.8125rem;font-weight:600;color:var(--ink);border-bottom:2px solid var(--accent-blue);padding-bottom:1px;transition:color .16s,border-color .16s}
+.project-foot .project-link::before{content:"";position:absolute;inset:-13px -10px}
+.project-foot .project-link:hover{color:var(--accent-blue-deep);border-bottom-color:var(--accent-blue-deep)}
+.project-foot .team{font-size:.8125rem;color:#5b5c5f;line-height:1.6;max-width:70%}
+.score{text-align:right;flex-shrink:0}
+.score strong{display:block;font-size:1.8rem;letter-spacing:-.03em;font-weight:400}
+.score span{font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase}
+.ranking{border-top:1px solid #1f202335;border-bottom:1px solid #1f202335}
+.ranking summary{padding:20px 0;font-size:.9375rem;list-style:none;display:flex;justify-content:space-between;gap:20px;cursor:pointer}
+.ranking summary::-webkit-details-marker{display:none}
+.ranking summary:after{content:'+';font-size:1.25rem}
+.ranking[open] summary:after{content:'−'}
+.ranking-list{padding-bottom:12px}
+.ranking-row{display:grid;grid-template-columns:30px 1fr 50px;gap:12px;padding:19px 0;border-top:1px solid #1f20231a;align-items:start}
+.ranking-row .place{font:600 .8125rem var(--sans);color:#707174;padding-top:3px;font-variant-numeric:tabular-nums}
+.ranking-row h4{font-size:.9375rem;line-height:1.4;margin:0 0 6px;font-weight:600}
+.ranking-row .members{font-size:.75rem;color:#6d6e71;line-height:1.65}
+.ranking-row .final-score{font-size:.875rem;text-align:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.project-note{font-size:.75rem;color:#696a6d;margin-top:25px;line-height:1.6}
+/* Thanks to sponsors and co-hosts */
+.thanks{background:#f6f6f3;color:var(--ink)}
+.thanks .section-label{border-color:#1f202333}
+.thanks .section-label span:last-child{color:#6a6b6e}
+.thanks-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:7vw;align-items:start}
+.thanks-copy p{max-width:440px;margin-top:24px;color:var(--ink-soft)}
+.thanks-names{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 var(--sp-5);border-top:1px solid #1f202333}
+.thanks-names li{padding:22px 0 0;font-family:var(--display);font-size:clamp(1.25rem,2.1vw,1.9rem);font-weight:500;letter-spacing:-.03em;line-height:1.2}
+.thanks-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.thanks .shot{aspect-ratio:3/4}
+.thanks .caption{flex-direction:column;gap:2px;color:#6e6f72}
+.thanks .caption b{color:#454649;font-weight:600}
+@media(max-width:760px){.thanks-grid{grid-template-columns:1fr;gap:40px}
+.thanks-names{margin-top:44px;grid-template-columns:1fr 1fr;gap:0 var(--sp-4)}
+.thanks-names li{padding:18px 0 4px}
+.thanks-photos{gap:12px}
+}
+.partner-heading{display:grid;grid-template-columns:1.3fr .7fr;gap:7vw;align-items:end;margin-bottom:55px}
+.partner-heading p{color:#babbbe;max-width:350px}
+.partner-gallery{display:grid;grid-template-columns:1fr 1.15fr 1.25fr;gap:25px;align-items:start}
+.partner-gallery .shot{aspect-ratio:3/4}
+.partner-gallery figure:nth-child(2) .shot{aspect-ratio:1/1}
+.partner-gallery figure:nth-child(3) .shot{aspect-ratio:16/9}
+.partner-gallery h3{font-size:1.32rem;line-height:1.2;letter-spacing:-.03em;margin-top:20px}
+.partner-gallery p{font-size:.9375rem;color:#b8b9bc;margin-top:10px;line-height:1.6}
+.quote-section{position:relative;background:var(--ink);color:var(--paper)}
+/* The photo's faces sit at roughly 30-49% of its height, so the frame is tall enough to keep them
+   well above the headline, which is held to two lines along the bottom edge. */
+.quote-photo{position:relative;isolation:isolate;display:flex;align-items:flex-end;overflow:hidden;height:clamp(440px,56vw,800px)}
+/* Carousel: a flex track slid sideways. A copy of the first slide sits after the last so the loop never rewinds;
+   the track snaps back to the real first slide once the copy is showing. Each slide sets its own crop focus (--pos)
+   so faces stay above the headline whatever the photo. */
+.quote-track{position:absolute;z-index:-2;inset:0;display:flex;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.quote-slide{flex:0 0 100%;height:100%}
+.quote-slide img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 30%)}
+/* The progress bar of the current photo is the timer: when its 3.5s fill ends, the carousel advances. It keeps
+   running on hover and focus, pauses only while the page is off screen, and does not run at all under reduced motion. */
+.quote-dots{position:absolute;z-index:3;left:var(--pad);bottom:clamp(12px,1.6vw,22px);display:flex;gap:6px}
+.quote-dots button{position:relative;width:40px;height:32px;padding:0;border:0;background:none;cursor:pointer}
+.quote-dots button::before,.quote-dots button::after{content:"";position:absolute;left:0;top:50%;height:3px;margin-top:-1.5px;border-radius:2px}
+.quote-dots button::before{right:0;background:rgba(250,249,244,.38)}
+.quote-dots button::after{width:0;background:var(--paper)}
+.quote-dots button[aria-current="true"]::after{animation:dotfill 3.5s linear forwards}
+.quote-photo.is-away .quote-dots button[aria-current="true"]::after{animation-play-state:paused}
+@keyframes dotfill{to{width:100%}}
+@media(prefers-reduced-motion:reduce){.quote-dots button[aria-current="true"]::after{animation:none;width:100%}}
+/* the watermark in some photos sits in the bottom-right corner, so this button lives top-right here */
+.quote-photo .background-photo-view{bottom:auto;top:20px;right:24px}
+.quote-photo:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#1f2023f2 0%,#1f202399 18%,#1f202300 44%)}
+/* .wrap centres itself with margin:auto, which in a flex column also centres it vertically; pin it to the bottom */
+.quote-content{width:100%;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:clamp(64px,5.8vw,86px)}
+.quote-content h2{font-size:clamp(2.1rem,4.6vw,4.3rem);line-height:1.04;max-width:1100px;margin:0;text-wrap:balance}
+.events-band{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(56px,7vw,96px)}
+.events-intro{max-width:520px;color:#dcdde0;font-size:1.0625rem}
+.events-label{display:block;margin:clamp(40px,5vw,64px) 0 18px;color:var(--muted)}
+.event-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:1000px){.event-cards{grid-template-columns:1fr}}
+.event-card{padding:28px 28px 30px;background:#28292c;border:1px solid var(--rline);border-radius:var(--radius-md)}
+.event-card .mono{color:var(--accent-blue)}
+.event-card h3{font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.15;margin:14px 0 10px;letter-spacing:-.03em}
+.event-card p{color:var(--muted);font-size:.9375rem}
+.event-card .event-note{margin-top:10px;padding-top:10px;border-top:1px solid var(--rline)}
+.events-more{margin-top:36px}
+.next{background:#f6f6f3;color:var(--ink)}
+.next .section-label{border-color:#1f202333}
+.next .section-label span:last-child{color:#6a6b6e}
+.next-intro{display:grid;grid-template-columns:1fr 1fr;gap:7vw;margin-bottom:58px}
+.next-intro p{color:#6a6b6e;margin-top:7px;max-width:455px}
+.proposal-label{color:#68696c;margin-bottom:15px}
+.opportunity{border-top:1px solid #1f202335}
+.opportunity:last-child{border-bottom:1px solid #1f202335}
+.opportunity summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:55px 1fr 28px;column-gap:20px;row-gap:4px;align-items:center;padding:28px 0}
+.opportunity summary::-webkit-details-marker{display:none}
+.opportunity summary .num{grid-row:1/3;color:#7b7c7f;font-family:var(--sans);font-size:.875rem;font-variant-numeric:tabular-nums}
+.opportunity summary h3{grid-column:2;grid-row:1;font-size:clamp(1.27rem,2.29vw,2.12rem);letter-spacing:-.03em}
+.opportunity summary .format{grid-column:2;grid-row:2;font-size:.875rem;color:#696a6d}
+/* drawn rather than typed: a rotated "+" glyph is not centred in its box, so it drifted when it became a cross */
+.opportunity summary .plus{grid-column:3;grid-row:1/3;justify-self:end;position:relative;width:18px;height:18px;font-size:0;color:transparent;transition:transform .2s}
+.opportunity summary .plus::before,.opportunity summary .plus::after{content:"";position:absolute;background:var(--ink);border-radius:1px}
+.opportunity summary .plus::before{left:0;right:0;top:50%;height:2px;margin-top:-1px}
+.opportunity summary .plus::after{top:0;bottom:0;left:50%;width:2px;margin-left:-1px}
+.opportunity[open] summary .plus{transform:rotate(45deg)}
+.opportunity-content{display:grid;grid-template-columns:1fr 1fr;gap:7vw;padding:0 0 32px 75px}
+.opportunity-content p{font-size:.9375rem;color:#616265}
+.opportunity-content b{font-weight:600;color:#292a2d}
+.next-note{font-size:.75rem;color:#78797c;margin-top:26px}
+.last-image-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;margin-top:66px;align-items:stretch}
+.last-image-grid .shot{aspect-ratio:16/10}
+.last-image-grid .caption{color:#6e6f72}
+.last-image-grid .caption b{color:#454649}
+.filled-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.closing{background:var(--blue);color:var(--ink);position:relative;overflow:hidden}
+.closing-inner{padding-top:94px;padding-bottom:86px;position:relative}
+.closing .mono{color:#3e3f42}
+.closing h2{font-size:clamp(2.8rem,7.14vw,7.22rem);line-height:.97;max-width:1080px;margin-top:35px}
+.closing-bottom{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-top:55px}
+.closing-bottom p{max-width:360px;color:#3b3c3f}
+.contact-link{font-size:clamp(1rem,2vw,1.6rem);padding-bottom:10px;border-bottom:1px solid #1f202370;display:flex;align-items:center;gap:35px}
+.contact-link:hover .arrow{transform:translate(4px,-4px)}
+.contact-link .arrow{transition:transform .3s}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:30px;padding-bottom:30px;color:#b4b5b8;font-size:.75rem}
+.footer-actions{display:flex;gap:20px;align-items:center}
+.quiet-btn{border:0;background:none;padding:8px 0;color:#b4b5b8;font-size:.75rem;text-decoration:underline;text-underline-offset:4px}
+.quiet-btn:hover{color:#faf9f4}
+.poster-link{display:flex;align-items:center;gap:14px;font-size:.8125rem;color:#c9cacd}
+.poster-thumb{width:50px;height:50px;object-fit:cover}
+dialog{background:#141518;color:#faf9f4;border:1px solid #e7e8eb25;padding:20px;max-width:min(1150px,95vw);max-height:93svh}
+dialog::backdrop{background:#0b0c0fe8;backdrop-filter:blur(10px)}
+.lightbox-toolbar{display:flex;justify-content:space-between;gap:20px;margin-bottom:16px;align-items:center;font-size:.875rem}
+.lightbox-toolbar button{background:#e7e8eb15;border:1px solid #e7e8eb33;padding:8px 12px;font-size:.875rem}
+.lightbox-image{max-height:73svh;max-width:88vw;width:auto;height:auto;margin:auto;object-fit:contain}
+.lightbox-caption{font-size:.75rem;color:#bcbdc0;margin-top:12px}
+.js-motion .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js-motion .reveal.in{opacity:1;transform:none}
+.js-motion .delay{transition-delay:.13s}
+.paused *, .paused *:before, .paused *:after{animation-play-state:paused!important;transition:none!important}
+.paused .reveal{opacity:1!important;transform:none!important}
+@keyframes ambient{
+  from{transform:translate(-5%,0) scale(.9)}
+  to{transform:translate(8%,8%) scale(1.15)}
+}
+@media(min-width:1650px){
+  .hero-inner{padding-top:90px}
+  .hero h1{font-size:9.01rem}
+  .hero-bottom{margin-top:70px}
+}
+@media(max-width:1050px){
+  .hero{padding-top:0;min-height:max(720px,calc(100svh - var(--nav-h)))}
+  .hero h1{font-size:8.5vw}
+  .hero-image{width:88%;object-position:78% center}
+  .hero-inner{padding-top:48px}
+  .hero-bottom{margin-top:56px}
+  .metric{padding:0 22px}
+  .partner-gallery{gap:18px}
+  .project-body h3{font-size:2.12rem}
+  .closing-bottom{align-items:start}
+  .contact-link{gap:18px}
+  .footer{flex-wrap:wrap}
+  .project-foot{align-items:start}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:calc(var(--nav-h) + 14px)}
+  .hero{padding-top:0;min-height:max(720px,calc(100svh - var(--nav-h)))}
+  .hero-inner{padding-top:30px}
+  .hero-top{margin-bottom:44px}
+  .hero-meta{margin-top:0;margin-bottom:0}
+  .hero-meta .mono,.hero-top .mono{font-size:.6875rem}
+  .hero-top .location{max-width:none}
+  .hero-image{inset:0;width:100%;height:100%;object-position:75% center;opacity:.55;-webkit-mask-image:none;mask-image:none}
+  .hero:after{background:linear-gradient(90deg,#1f2023ce,transparent),linear-gradient(0deg,#1f2023 0%,#1f202350 50%,#1f202388 100%)}
+  .hero h1{font-size:clamp(3.06rem,10.9vw,5.1rem);line-height:.99}
+  .hero-bottom{display:block;margin-top:36px}
+  .hero-summary{max-width:600px}
+  .hero-summary p{font-size:1rem}
+  .hero-lockup{width:min(29vw,115px);margin-top:0}
+  .hero-issue{margin-top:42px}
+  .hero-issue b{font-size:2.8rem;font-family:var(--display)}
+  .metric-grid{padding-top:36px;padding-bottom:36px;grid-template-columns:1fr;gap:26px}
+  .metric{padding:24px 0 0;border-left:0;border-top:1px solid #1f202324;display:grid;grid-template-columns:140px 1fr;column-gap:22px;align-items:center}
+  .metric:first-child{border-top:0;padding-top:0}
+  .metric-num{font-size:4.08rem;grid-row:1/3;font-family:var(--display)}
+  .metric-title{font-size:1rem;margin-top:5px;align-self:end}
+  .metric small{font-size:.75rem;align-self:start}
+  .pad-y{padding-top:66px;padding-bottom:66px}
+  .section-label{margin-bottom:36px;gap:22px}
+  .section-label .mono{font-size:.6875rem}
+  .section-label span:last-child{text-align:right}
+  .intro-grid,.next-intro,.partner-heading{grid-template-columns:1fr;gap:24px}
+  .section-title{font-size:clamp(2.12rem,8.5vw,3.4rem)}
+  .intro-copy{padding-top:0}
+  .story-photos{grid-template-columns:1fr;gap:32px;margin-top:35px}
+  .small-photo{margin-top:0;width:82%;margin-left:auto}
+  .project-head{display:block;margin-bottom:32px}
+  .project-head p{margin-top:22px}
+  .project-grid{grid-template-columns:1fr;gap:45px}
+  .project-top .mono{font-size:.6875rem}
+  .project-body h3{font-size:2.21rem}
+  .project-description{min-height:0}
+  .partner-heading{margin-bottom:34px}
+  .partner-gallery{grid-template-columns:1fr;gap:38px}
+  .partner-gallery figure:nth-child(2),.partner-gallery figure:nth-child(3){margin-top:0}
+  .partner-gallery figure:nth-child(1),.partner-gallery figure:nth-child(2),.partner-gallery figure:nth-child(3){width:100%;margin-left:0}
+  .partner-gallery .shot{aspect-ratio:4/5}
+  .partner-gallery figure:nth-child(1) .shot{aspect-ratio:3/4}
+  .partner-gallery figure:nth-child(3) .shot{aspect-ratio:16/9}
+  .quote-content h2{font-size:clamp(1.9rem,8.4vw,2.6rem)}
+  .event-cards{grid-template-columns:1fr;gap:14px}
+  .event-card{padding:24px}
+  .next-intro{margin-bottom:35px}
+  .opportunity summary{grid-template-columns:25px 1fr 24px;column-gap:12px;padding:22px 0}
+  .opportunity summary .format{font-size:.8125rem}
+  .opportunity summary h3{font-size:1.49rem}
+  .opportunity-content{grid-template-columns:1fr;gap:15px;padding:0 0 26px 37px}
+  .last-image-grid{grid-template-columns:1fr;margin-top:40px}
+  .closing-inner{padding-top:60px;padding-bottom:65px}
+  .closing h2{font-size:clamp(2.8rem,10.2vw,4.67rem)}
+  .closing-bottom{display:block;margin-top:32px}
+  .contact-link{margin-top:30px;width:fit-content;font-size:1.125rem;gap:24px}
+  .footer{align-items:start;gap:24px}
+  .footer-actions{width:100%;justify-content:space-between}
+  .hero-glow{display:none}
+  .caption{font-size:.75rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js-motion .reveal{opacity:1;transform:none}
+}
+@media print{
+  .hero{padding-top:0;min-height:max(720px,calc(100svh - var(--nav-h)))}
+  .hero-inner{padding-top:0}
+  .hero{padding-top:0;min-height:max(720px,calc(100svh - var(--nav-h)))}
+  .reveal{opacity:1!important;transform:none!important}
+  .pad-y{padding-top:45px;padding-bottom:45px}
+  .project-grid{display:block}
+  .project{break-inside:avoid;margin-bottom:30px}
+  .project-image{height:180px;aspect-ratio:auto}
+  .hero,.metrics,.project-section,.next,.closing{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .ranking{break-inside:avoid}
+  .footer{padding-bottom:20px}
+  body{font-size:12px;font-family:var(--sans)}
+  a[href^='mailto']:after{content:none}
+}
+.project-directory{margin-top:56px}
+.project-directory-list{display:grid;grid-template-columns:1fr 1fr;column-gap:55px}
+.project-directory .ranking-row{grid-template-columns:52px 1fr;gap:14px}
+.project-directory .ranking-row .place{white-space:nowrap}
+.project-directory .ranking-row .members{font-size:.8125rem}
+.project-directory .ranking-row .project-link{position:relative;display:inline-block;margin-top:10px;font-size:.8125rem;font-weight:600;color:var(--ink);border-bottom:2px solid var(--accent-blue);padding-bottom:1px;transition:color .16s,border-color .16s}
+/* the visible link is small; an invisible box around it brings the tap target to ~44px without changing the spacing */
+.project-directory .ranking-row .project-link::before{content:"";position:absolute;inset:-13px -10px}
+.project-directory .ranking-row .project-link:hover{color:var(--accent-blue-deep);border-bottom-color:var(--accent-blue-deep)}
+@media(max-width:760px){
+  .project-directory{margin-top:42px}
+  .project-directory-list{grid-template-columns:1fr}
+  .project-directory .ranking-row{grid-template-columns:52px 1fr}
+}
+.hero h1{font-size:4.59rem;line-height:.99;width:100%;max-width:680px}
+@media(min-width:1650px){
+  .hero h1{font-size:6.54rem}
+}
+@media(min-width:761px) and (max-width:1050px){
+  .hero h1{font-size:6.38vw}
+}
+@media(max-width:760px){
+  .hero h1{font-size:clamp(2.55rem,9.01vw,3.91rem);line-height:1.02}
+}
+.platform-section{background:#28292c;color:var(--paper);position:relative;overflow:hidden}
+.platform-section:before{content:'';position:absolute;width:60vw;height:60vw;right:-34vw;top:-29vw;border-radius:50%;background:radial-gradient(circle,#8e99f721,transparent 67%);pointer-events:none}
+.platform-section .wrap{position:relative}
+.platform-intro{display:grid;grid-template-columns:1.25fr .75fr;gap:8vw;align-items:end;margin-bottom:72px}
+.platform-intro p{max-width:480px;color:#d0d1d4}
+.platform-intro strong{color:#faf9f4;font-weight:600}
+.platform-section .section-title em{font-style:normal;color:var(--blue)}
+.platform-phase{color:var(--blue);margin-bottom:17px}
+.platform-journey{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #8e99f78c}
+.platform-journey li{padding:20px 22px 48px 0;min-width:0;position:relative}
+.platform-journey li:not(:last-child){border-right:1px solid #e7e8eb20;padding-right:20px}
+.platform-journey li:not(:first-child){padding-left:20px}
+.platform-journey li:before{content:'';position:absolute;width:7px;height:7px;border-radius:50%;top:-4px;left:0;background:var(--blue)}
+.platform-journey li:not(:first-child):before{left:20px}
+.platform-journey .step{color:#a7a8ab;display:block;margin:0 0 38px}
+.platform-journey h3{font-size:clamp(1.19rem,1.7vw,1.95rem);letter-spacing:-.03em;line-height:1.12;min-height:2.25em;margin-bottom:14px}
+.platform-journey p{font-size:.9rem;line-height:1.5;color:#bfc0c3;max-width:210px}
+.platform-after{display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;padding:50px 0 10px;border-top:1px solid #e7e8eb33}
+.platform-after h3{font-size:clamp(2.21rem,3.82vw,4.08rem);line-height:1.02;max-width:500px}
+.platform-after h3 span{color:var(--blue)}
+.platform-after-intro{color:#cacbce;margin-top:22px;max-width:430px}
+.platform-destinations{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.platform-destinations li{padding:22px 24px;display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start;background:#323336;border:1px solid #8e99f735;border-radius:16px;transition:background .25s,transform .25s,border-color .25s}
+.platform-destinations li:hover{background:#404144;border-color:#8e99f788;transform:translateY(-3px)}
+.platform-destinations .mono{color:var(--blue);padding-top:5px}
+.platform-destinations h4{font-size:1.1rem;font-weight:500;letter-spacing:-.03em;margin:0 0 5px;font-family:var(--display)}
+.platform-destinations p{font-size:.875rem;color:#c5c6c9}
+.platform-compound{margin-top:84px;border-top:1px solid #8e99f770;padding:27px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start}
+.platform-compound strong{display:block;font-size:clamp(1.44rem,2.12vw,2.25rem);line-height:1.1;font-weight:500;letter-spacing:-.03em;font-family:var(--display)}
+.platform-compound p{font-size:.9375rem;color:#d1d2d5;max-width:520px}
+.platform-status{display:block;color:#b3b4b7;margin:12px 0 0}
+@media(max-width:1050px){
+  .platform-intro{gap:5vw}
+  .platform-journey h3{font-size:1.27rem}
+  .platform-journey li{padding-right:12px}
+  .platform-journey li:not(:first-child){padding-left:12px}
+  .platform-journey li:not(:first-child):before{left:12px}
+}
+@media(max-width:760px){
+  .hero{padding-top:0;min-height:max(720px,calc(100svh - var(--nav-h)))}
+  .platform-intro,.platform-after,.platform-compound{grid-template-columns:1fr;gap:24px}
+  .platform-intro{margin-bottom:52px}
+  .platform-journey{grid-template-columns:1fr 1fr}
+  .platform-journey li{border-bottom:1px solid #e7e8eb24;min-height:185px;padding:17px 16px 24px 0}
+  .platform-journey li:not(:first-child){padding-left:0}
+  .platform-journey li:not(:first-child):before{left:0}
+  .platform-journey li:nth-child(2n){padding-left:18px!important;border-right:0}
+  .platform-journey li:nth-child(2n):before{left:18px}
+  .platform-journey li:nth-child(2n+1){border-right:1px solid #e7e8eb20}
+  .platform-journey li:last-child{grid-column:1/-1;min-height:0;padding-bottom:30px}
+  .platform-journey .step{margin-bottom:25px}
+  .platform-journey h3{font-size:1.15rem;min-height:0}
+  .platform-journey p{font-size:.875rem}
+  .platform-after{padding-top:45px}
+  .platform-after h3{font-size:clamp(2.12rem,7.65vw,3.23rem)}
+  .platform-compound{margin-top:50px}
+  .platform-destinations li{padding:18px 20px}
+}
+.media-shot{position:absolute;inset:0;width:100%;height:100%;cursor:zoom-in}
+.shot{cursor:zoom-in;color:#faf9f4}
+.shot:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.shot:focus-visible img{transform:scale(1.035)}
+.shot:after{z-index:3;color:#faf9f4;pointer-events:none}
+.background-photo-view{position:absolute;right:24px;bottom:24px;z-index:3;width:36px;height:36px;display:grid;place-items:center;padding:0;border:0;background:#1f2023b3;backdrop-filter:blur(8px);color:#faf9f4;font-size:20px;cursor:zoom-in;opacity:0;transition:opacity .25s}
+.hero:hover .background-photo-view,.quote-photo:hover .background-photo-view,.background-photo-view:focus-visible{opacity:1}
+@media(hover:none){
+  .shot:after,.background-photo-view{opacity:1}
+}
+.media-frame{position:relative}
+.collab .wide-shot{aspect-ratio:16/9}
+.fill-frame{aspect-ratio:16/10;overflow:hidden;background:var(--white-tint)}
+.project-image .filled-image{object-fit:contain}
+/* Scroll progress / section map (same style and behaviour as the Makeathon sponsorship page; it sits under the nav here) */
+.progress{position:fixed;top:calc(var(--nav-h) - 2px);left:0;width:100%;height:2px;z-index:51;transition:height .22s var(--ease)}
+.progress::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
+.pg-layer{position:absolute;inset:0;display:flex;overflow:hidden}
+.pg-base{background:color-mix(in srgb,var(--ink) 38%,var(--white))}
+.pg-fill{background:var(--blue);color:var(--ink);clip-path:inset(0 100% 0 0);pointer-events:none;transition:clip-path .2s var(--ease)}
+.pg-base,.pg-fill{font:600 .6875rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.pg-seg{display:flex;gap:.6em;align-items:center;min-width:0;padding:0 12px;color:var(--white);text-decoration:none;white-space:nowrap;border-left:1px solid var(--ink);opacity:0;transition:flex-basis .2s var(--ease),opacity .15s,background .15s}
+.pg-fill .pg-seg{color:var(--ink);border-left-color:transparent}
+.pg-seg:first-child{border-left:0}
+.pg-seg b{flex:none;font-weight:700}
+.pg-seg span{overflow:hidden;text-overflow:ellipsis}
+.pg-base .pg-seg:hover{background:color-mix(in srgb,var(--ink) 55%,var(--white))}
+.progress.open{height:30px}
+.progress.open .pg-seg{opacity:1}
+.progress.open .pg-base{cursor:pointer}
+.progress:not(.open) .pg-seg{pointer-events:none}
+.pg-seg:focus-visible{outline:2px solid var(--white);outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){.progress,.pg-seg{transition:none}}
+@media(max-width:1050px){
+  .platform-journey h3{font-size:0.935rem;overflow-wrap:anywhere}
+}
+.btn{display:inline-block;font-family:var(--sans);font-weight:600;font-size:var(--fs-ui);padding:var(--sp-3) var(--sp-5);background:var(--accent-blue);color:var(--ink);border-radius:var(--radius-sm);border:1.5px solid var(--accent-blue);transition:background .16s,color .16s}
+.btn:hover{background:var(--accent-blue-deep);border-color:var(--accent-blue-deep);color:#fff}
+/* ---------- Primary navigation (shared by every page) ---------- */
+nav{position:sticky;top:0;z-index:50;line-height:1.6;background:rgba(250,249,244,.88);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+nav.scrolled{backdrop-filter:blur(12px) saturate(120%);-webkit-backdrop-filter:blur(12px) saturate(120%);border-bottom-color:var(--line);box-shadow:0 8px 24px rgba(31,32,35,.04)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);max-width:var(--maxw);margin:0 auto;padding:0 var(--sp-5)}
+.wordmark{display:inline-flex;align-items:center;color:var(--ink)}
+.wordmark img{display:block;width:auto;height:42px}
+.nav-right{display:flex;align-items:center;gap:var(--sp-7)}
+.nav-links{display:flex;align-items:center;gap:var(--sp-6)}
+.nav-links a{position:relative;padding:var(--sp-2) 0;font-size:var(--fs-ui);font-weight:600;color:var(--ink-soft);transition:color .16s}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--ink)}
+.nav-links a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:1px;background:var(--accent-blue)}
+nav a:focus-visible,nav button:focus-visible{outline:2px solid var(--accent-blue);outline-offset:3px}
+nav .btn{padding:var(--sp-2) var(--sp-4);font-size:var(--fs-label)}
+.nav-toggle{display:none;width:44px;height:44px;align-items:center;justify-content:center;margin-right:-10px;padding:0;border:0;border-radius:var(--radius-sm);background:transparent;color:var(--ink);cursor:pointer}
+.nav-toggle .bars,.nav-toggle .bars::before,.nav-toggle .bars::after{display:block;width:20px;height:2px;border-radius:1px;background:currentColor;transition:transform .2s,background .2s}
+.nav-toggle .bars{position:relative}
+.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0}
+.nav-toggle .bars::before{top:-6px}
+.nav-toggle .bars::after{top:6px}
+nav.open .nav-toggle .bars{background:transparent}
+nav.open .nav-toggle .bars::before{transform:translateY(6px) rotate(45deg)}
+nav.open .nav-toggle .bars::after{transform:translateY(-6px) rotate(-45deg)}
+/* Phones: the bar keeps the wordmark, the call to action and a menu button;
+   the page links drop into a panel under the bar. */
+@media(max-width:600px){
+  :root{--nav-h:64px}
+  .nav-in{padding:0 22px}
+  .wordmark img{height:38.4px}
+  .nav-right{gap:var(--sp-3)}
+  .nav-toggle{display:inline-flex}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:var(--sp-2) 0;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 16px 32px rgba(31,32,35,.08)}
+  nav.open .nav-links{display:flex}
+  .nav-links a{padding:var(--sp-4) 22px;font-size:var(--fs-body)}
+  .nav-links a[aria-current="page"]{box-shadow:inset 3px 0 0 var(--accent-blue)}
+  .nav-links a[aria-current="page"]::after{display:none}
+}
+@media(prefers-reduced-motion:reduce){.nav-toggle .bars,.nav-toggle .bars::before,.nav-toggle .bars::after{transition:none}}
+
+/* This page's ground is dark, so the shared translucent nav would blend into a muddy grey. */
+nav{background:var(--white)}
+@media(max-width:760px){
+  .hero{display:flex;flex-direction:column;min-height:max(640px,calc(100svh - var(--nav-h)))}
+  .hero-inner{flex:1;display:flex;flex-direction:column;padding-top:28px;padding-bottom:36px}
+  .hero-top{margin-bottom:0}
+  .hero h1{margin-top:auto}
+  .hero-bottom{padding-bottom:0}
+}
+
+/* ---- Physical AI recap additions ---- */
+.panel-photo{margin-bottom:56px}
+.panel-photo .shot{aspect-ratio:16/9}
+.speakers{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #8e99f78c}
+.speakers li{position:relative;padding:20px 18px 8px 0;min-width:0}
+.speakers li:not(:first-child){padding-left:18px;border-left:1px solid #e7e8eb20}
+.speakers li:before{content:'';position:absolute;width:7px;height:7px;border-radius:50%;top:-4px;left:0;background:var(--blue)}
+.speakers li:not(:first-child):before{left:18px}
+.speakers .step{color:#a7a8ab;display:block;margin:0 0 22px}
+.speakers h3{font-size:clamp(1.1rem,1.5vw,1.5rem);line-height:1.15;margin-bottom:10px}
+.speakers p{font-size:.875rem;line-height:1.5;color:#bfc0c3}
+.figure-no{white-space:nowrap}
+.partner-gallery--pair{grid-template-columns:1fr 1fr;margin-top:40px}
+.partner-gallery--first{margin-top:0}
+.partner-gallery.partner-gallery--pair figure .shot{aspect-ratio:4/3}
+.photo-band{background:var(--ink);line-height:0}
+.photo-band .photo-band-shot{display:block;width:100%;height:clamp(360px,52vw,820px);aspect-ratio:auto}
+.photo-band img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+@media(max-width:760px){.partner-gallery--pair{grid-template-columns:1fr;margin-top:38px}}
+@media(max-width:760px){.metric{grid-template-columns:168px 1fr}.metric-num{font-size:3.4rem}.metric small br{display:none}}
+.event-card{display:flex;flex-direction:column}
+.event-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.event-pill{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:7px 12px;border:1px solid var(--rline);border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--paper);transition:background .16s,border-color .16s,color .16s}
+.event-pill .arrow{width:1.1em;height:1.1em}
+.event-pill:hover{border-color:var(--blue);color:var(--blue)}
+.event-pill--open{--go:#5ccf8a;--go-deep:#3fb46e;background:var(--go);border-color:var(--go);color:var(--ink)}
+.event-pill--open:hover{background:var(--go-deep);border-color:var(--go-deep);color:var(--ink)}
+.event-dot{width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.thanks-names--five{grid-template-columns:repeat(5,1fr)}
+@media(max-width:760px){.thanks-names--five{grid-template-columns:1fr 1fr}}
+.thanks-grid--solo{grid-template-columns:1fr}
+.thanks-grid--solo .thanks-copy p{max-width:560px}
+.thanks-people{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.thanks-people li{font-size:.8125rem;border:1px solid #1f202330;padding:8px 12px;color:var(--ink-soft)}
+.event-cards--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-section .project-top .rank{text-transform:uppercase}
+@media(max-width:1050px){.speakers{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.speakers li:nth-child(3n+1){padding-left:0;border-left:0}.speakers li:nth-child(3n+1):before{left:0}}
+@media(max-width:760px){.speakers{grid-template-columns:1fr 1fr}.speakers li{padding-left:18px!important;border-left:1px solid #e7e8eb20!important}.speakers li:nth-child(odd){padding-left:0!important;border-left:0!important}.speakers li:before{left:18px!important}.speakers li:nth-child(odd):before{left:0!important}.panel-photo{margin-bottom:40px}.event-cards--two{grid-template-columns:1fr}}
+@media(max-width:1000px){.event-cards--two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#impact">Skip to report</a>
+<nav id="nav" aria-label="Primary">
+  <div class="nav-in">
+    <a class="wordmark" href="/" aria-label="FIG Studio — Home"><img src="../fig-logo-vector.svg" alt="FIG Studio"></a>
+    <div class="nav-right">
+      <div class="nav-links" id="nav-links">
+        <a href="/">Home</a>
+        <div class="nav-dd" id="nav-events">
+          <a class="nav-dd-btn" href="/#event-tiles" aria-haspopup="true" aria-expanded="false" aria-controls="nav-events-menu" aria-current="page">Events<span class="chev" aria-hidden="true"></span></a>
+          <div class="nav-dd-menu" id="nav-events-menu"></div>
+        </div>
+      </div>
+      <a class="btn" href="mailto:contact@figstudio.vc">Work With Us</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span class="bars" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</nav><div class="progress" id="progress" role="navigation" aria-label="Jump to section"><div class="pg-layer pg-base"><a class="pg-seg" href="#top" data-target="top"><b>00</b><span>/ Overview</span></a><a class="pg-seg" href="#build" data-target="build"><b>01</b><span>/ The build</span></a><a class="pg-seg" href="#demos" data-target="demos"><b>02</b><span>/ Winners Demo</span></a><a class="pg-seg" href="#panel" data-target="panel"><b>03</b><span>/ The panel</span></a><a class="pg-seg" href="#room" data-target="room"><b>04</b><span>/ In the room</span></a><a class="pg-seg" href="#thanks" data-target="thanks"><b>05</b><span>/ With thanks</span></a><a class="pg-seg" href="#community" data-target="community"><b>—</b><span>/ Community</span></a><a class="pg-seg" href="#next" data-target="next"><b>06</b><span>/ The next partnership</span></a><a class="pg-seg" href="#contact" data-target="contact"><b>—</b><span>/ Get in touch</span></a></div><div class="pg-layer pg-fill" aria-hidden="true"><div class="pg-seg" data-target="top"><b>00</b><span>/ Overview</span></div><div class="pg-seg" data-target="build"><b>01</b><span>/ The build</span></div><div class="pg-seg" data-target="demos"><b>02</b><span>/ Winners Demo</span></div><div class="pg-seg" data-target="panel"><b>03</b><span>/ The panel</span></div><div class="pg-seg" data-target="room"><b>04</b><span>/ In the room</span></div><div class="pg-seg" data-target="thanks"><b>05</b><span>/ With thanks</span></div><div class="pg-seg" data-target="community"><b>—</b><span>/ Community</span></div><div class="pg-seg" data-target="next"><b>06</b><span>/ The next partnership</span></div><div class="pg-seg" data-target="contact"><b>—</b><span>/ Get in touch</span></div></div></div></div>
+<main>
+<section class="hero" id="top"><img class="hero-image" fetchpriority="high" decoding="async" src="ai-design-makeathon-2026/img/hero.jpg" alt="Hongyang Liu presents the Track 2 winning film Like a Drop to a full room at the Winners Demo in San Francisco"><div class="hero-glow" aria-hidden="true"></div><div class="hero-inner wrap"><div class="hero-top"><div class="hero-meta"><span class="eyebrow mono">FIG AI Design Makeathon 2026</span></div><span class="mono location">Online build · November 7 — 11, 2026<br>Winners Demo · November 16 · San Francisco</span></div><h1 class="reveal">Five days of building. <span class="outline">One night to show it.</span></h1><div class="hero-bottom"><div class="hero-summary reveal delay"><p>340 designers, students and creative technologists built AI products, films and brands online, then the winning teams brought their work to a room in San Francisco. A closer look at what they made.</p><a class="text-link" href="#impact">Explore the impact <span class="arrow arrow--down" aria-hidden="true"></span></a></div></div></div><button type="button" class="background-photo-view" data-lightbox-source=".hero .hero-image" aria-label="Enlarge background event photo"><span class="arrow arrow--ne" aria-hidden="true"></span></button></section>
+<section class="metrics" id="impact" aria-label="Event impact"><div class="metric-grid wrap"><div class="metric"><div class="metric-num" data-count="340">340</div><b class="metric-title">Participants</b><small>Design students and young <br>design professionals</small></div><div class="metric"><div class="metric-num" data-count="76">76</div><b class="metric-title">Submissions</b><small>Working prototypes, films <br>and brand systems</small></div><div class="metric"><div class="metric-num" data-count="10">10</div><b class="metric-title">Winning projects</b><small>Across three tracks, presented <br>live in San Francisco</small></div></div></section>
+<section class="wrap pad-y" id="build"><div class="section-label"><span class="mono">01 / The build</span><span class="mono">Online · Nov 7 — 11</span></div><div class="intro-grid"><h2 class="section-title reveal">Designers,<br>building with<br><span style="color:var(--blue)">AI tools.</span></h2><div class="intro-copy reveal delay"><p>For five days, participants worked online in three tracks: AI agent products with Lovable, short films with Pika and StoryVerse, and brand and visual systems with Lovart. Workshops, office hours and a panel ran alongside the build.</p><p>A panel of more than 20 judges from companies including Microsoft, OpenAI, Apple, Adobe and Amazon reviewed the submissions, and ten projects were chosen to present at the Winners Demo.</p><div class="inline-chips"><span>Track 1 · AI Agent Product Design</span><span>Track 2 · Creative Storytelling</span><span>Track 3 · Visual &amp; Brand Design</span></div></div></div><div class="story-photos"><figure class="reveal"><div class="media-frame collab"><button class="shot wide-shot" data-lightbox aria-label="Enlarge welcome photo"><img src="ai-design-makeathon-2026/img/welcome.jpg" alt="The host opens the Winners Demo in front of a slide thanking the sponsors and community partners" loading="lazy"></button></div><figcaption class="caption"><b>Made possible together: opening the Winners Demo.</b><span class="figure-no">FIG. 01</span></figcaption></figure><figure class="small-photo reveal delay"><div class="media-frame"><button class="shot portrait-shot" data-lightbox aria-label="Enlarge audience photo"><img src="ai-design-makeathon-2026/img/audience.jpg" alt="Participants seated at tables at Third Coast Foundry, watching the stage" loading="lazy" style="object-position:55% 50%"></button></div><figcaption class="caption"><b>Participants at Third Coast Foundry.</b><span class="figure-no">FIG. 02</span></figcaption></figure></div></section>
+<section class="project-section pad-y" id="demos"><div class="wrap"><div class="section-label"><span class="mono">02 / Winners Demo</span><span class="mono">Nov 16 · San Francisco</span></div><div class="project-head"><h2 class="section-title reveal">From idea<br>to demo.</h2><p class="reveal delay">The winning teams took the stage at Third Coast Foundry to show what they built, from agents that keep people in charge to a ninety-second film about a raindrop.</p></div><div class="project-grid">
+<article class="project reveal"><div class="project-top"><span class="mono">Track 1 · 1st Place</span><span class="rank mono">with Lovable</span></div><div class="project-image"><button type="button" class="shot media-shot" data-lightbox aria-label="Enlarge Clearway demo photo"><img class="filled-image" src="ai-design-makeathon-2026/img/demo-clearway.jpg" alt="The Clearway team presents a slide reading AI agents take on the legwork, and the operator stays in charge of every decision" loading="lazy"></button></div><div class="project-body"><span class="project-kicker"><span class="mono">AI Agent Product Design</span></span><h3>Clearway</h3><p class="project-description">Operator and AI agent collaboration for traffic management centers: agents take on the legwork, and the operator stays in charge of every decision.</p></div></article>
+<article class="project reveal delay"><div class="project-top"><span class="mono">Track 1 · 2nd Place</span><span class="rank mono">with Lovable</span></div><div class="project-image"><button type="button" class="shot media-shot" data-lightbox aria-label="Enlarge TrialOps demo photo"><img class="filled-image" src="ai-design-makeathon-2026/img/demo-trialops.jpg" alt="The TrialOps team presents a slide reading Five agents do the checking. People make every call." loading="lazy"></button></div><div class="project-body"><span class="project-kicker"><span class="mono">AI Agent Product Design</span></span><h3>TrialOps</h3><p class="project-description">Five agents check eligibility, scheduling, documentation, compliance and recruitment for clinical trials. People make every call.</p></div></article>
+<article class="project reveal"><div class="project-top"><span class="mono">Track 1 · 4th Place</span><span class="rank mono">with Lovable</span></div><div class="project-image"><button type="button" class="shot media-shot" data-lightbox aria-label="Enlarge Freelancer’s Struggle demo photo"><img class="filled-image" src="ai-design-makeathon-2026/img/demo-freelancer.jpg" alt="Jess Chen presents her project while a recorded demo plays on the screen" loading="lazy" style="object-position:30% 50%"></button></div><div class="project-body"><span class="project-kicker"><span class="mono">AI Agent Product Design</span></span><h3>The Freelancer’s Struggle</h3><p class="project-description">Jess Chen’s AI agent for reducing the one-person business burden.</p></div></article>
+<article class="project reveal delay"><div class="project-top"><span class="mono">Track 2 · 1st Place</span><span class="rank mono">StoryVerse Award</span></div><div class="project-image"><button type="button" class="shot media-shot" data-lightbox aria-label="Enlarge Like a Drop demo photo"><img class="filled-image" src="ai-design-makeathon-2026/img/demo-like-a-drop.jpg" alt="Hongyang Liu presents Like a Drop, with the team’s title slide on screen" loading="lazy"></button></div><div class="project-body"><span class="project-kicker"><span class="mono">Creative Storytelling with Pika &amp; StoryVerse</span></span><h3>Like a Drop</h3><p class="project-description">On a rainy drive, one raindrop on the car window becomes a tiny water creature and lives a whole life on the glass. A ninety-second film with no dialogue, by Ruoxing Mao, Hongyang Liu and Siyi Chen.</p></div></article>
+</div>
+<p class="platform-phase mono">All ten winning projects</p><ol class="speakers"><li class="reveal"><span class="step mono">Track 1 · 1st</span><h3>Clearway</h3><p>Rashmi Vijay Raisinghani, Roshni Raisinghani</p></li><li class="reveal"><span class="step mono">Track 1 · 2nd</span><h3>TrialOps</h3><p>Dvija Patel, Vrushti Desai, Sneha Yalavarti, Akshar Vandara, Aum Sathwara</p></li><li class="reveal"><span class="step mono">Track 1 · 3rd</span><h3>Tandem</h3><p>Anne Lin, Sebastian Moreano Mesa, Victor Fang, Anna Hu, Sree Sevithaa</p></li><li class="reveal"><span class="step mono">Track 1 · 4th</span><h3>The Freelancer’s Struggle</h3><p>Jess Chen</p></li><li class="reveal"><span class="step mono">Track 1 · Joint 5th</span><h3>Trellis</h3><p>Sydney Nguyen, Michelle Bui</p></li><li class="reveal"><span class="step mono">Track 1 · Joint 5th</span><h3>Ariadne</h3><p>Ambika Tripathi, Erika Delfino</p></li></ol><ol class="speakers" style="margin-top:28px"><li class="reveal"><span class="step mono">Track 2 · 1st</span><h3>Like a Drop</h3><p>Hongyang Liu, Ruoxing Mao, Siyi Chen</p></li><li class="reveal"><span class="step mono">Track 2 · 2nd</span><h3>The Liars’ Championship</h3><p>Sanny</p></li><li class="reveal"><span class="step mono">Track 2 · 3rd</span><h3>My Shadow Fell in Love First</h3><p>Hang Xie</p></li><li class="reveal"><span class="step mono">Track 3 · Winner</span><h3>nosh</h3><p>Mila Scholz</p></li></ol>
+</div></section>
+<section class="platform-section pad-y" id="panel"><div class="wrap"><div class="section-label"><span class="mono">03 / The panel</span><span class="mono">After the demos</span></div><div class="platform-intro"><h2 class="section-title reveal">Beyond making,<br><em>in the AI era.</em></h2><p class="reveal delay">What new opportunities open up for designers and artists when AI can make the first draft? An investor, a design educator, a product designer, a founder and a creative director took the question to the room.</p></div><figure class="panel-photo reveal"><div class="media-frame"><button class="shot" data-lightbox aria-label="Enlarge panel photo"><img src="ai-design-makeathon-2026/img/panel.jpg" alt="Five panelists seated in front of the slide Beyond Making: New Opportunities for Designers and Artists in the AI Era" loading="lazy"></button></div></figure><p class="platform-phase mono">On the panel / left to right</p><ol class="speakers"><li class="reveal"><span class="step mono">Moderator</span><h3>Benny Liao</h3><p>Partner, Alpha Intelligence Capital</p></li><li class="reveal"><span class="step mono">Education</span><h3>Fred McHale</h3><p>Executive Director of Product Design, Academy of Art University</p></li><li class="reveal"><span class="step mono">Product design</span><h3>Heewon Moon</h3><p>Product Designer, Microsoft</p></li><li class="reveal"><span class="step mono">Founder</span><h3>Minnie Ma</h3><p>Co-founder, INTO YOU</p></li><li class="reveal"><span class="step mono">Creative</span><h3>Emily Yi</h3><p>Creative Director, StoryVerse</p></li></ol></div></section>
+<section class="wrap pad-y" id="room"><div class="section-label"><span class="mono">04 / In the room</span><span class="mono">Questions · Answers · Laughs</span></div><div class="partner-heading"><h2 class="section-title reveal">The conversation<br>kept going.</h2><p class="reveal delay">Teams fielded questions from the floor, and the panel drew more than a few laughs.</p></div><div class="partner-gallery partner-gallery--pair partner-gallery--first"><figure class="reveal"><div class="media-frame"><button class="shot" data-lightbox aria-label="Enlarge panel photo"><img src="ai-design-makeathon-2026/img/panel-heewon.jpg" alt="Heewon Moon of Microsoft speaks on the panel" loading="lazy"></button></div><h3>A product designer’s view.</h3><p>Heewon Moon (Microsoft) on designing with AI every day.</p></figure><figure class="reveal delay"><div class="media-frame"><button class="shot" data-lightbox aria-label="Enlarge panel photo"><img src="ai-design-makeathon-2026/img/panel-minnie-emily.jpg" alt="Minnie Ma of INTO YOU laughs while answering a question, next to Emily Yi of StoryVerse" loading="lazy"></button></div><h3>A founder and a creative director.</h3><p>Minnie Ma (INTO YOU) and Emily Yi (StoryVerse).</p></figure></div><div class="partner-gallery partner-gallery--pair"><figure class="reveal"><div class="media-frame"><button class="shot" data-lightbox aria-label="Enlarge Q&amp;A photo"><img src="ai-design-makeathon-2026/img/qa-trialops.jpg" alt="A member of the TrialOps team answers a question with the microphone, teammates beside him" loading="lazy"></button></div><h3>Questions from the floor.</h3><p>The TrialOps team takes the Q&amp;A.</p></figure><figure class="reveal delay"><div class="media-frame"><button class="shot" data-lightbox aria-label="Enlarge moderator photo"><img src="ai-design-makeathon-2026/img/panel-benny.jpg" alt="Moderator Benny Liao of Alpha Intelligence Capital smiles while holding the microphone" loading="lazy"></button></div><h3>Keeping it moving.</h3><p>Moderator Benny Liao (Alpha Intelligence Capital).</p></figure></div></section>
+<section class="photo-band" aria-label="The room during the panel"><button type="button" class="shot photo-band-shot" data-lightbox aria-label="Enlarge photo of the room during the panel"><img src="ai-design-makeathon-2026/img/room-panel.jpg" alt="The audience at Third Coast Foundry watches the panel from their tables" loading="lazy"></button></section>
+<section class="thanks pad-y" id="thanks"><div class="wrap"><div class="section-label"><span class="mono">05 / With thanks</span><span class="mono">Sponsors, partners, judges &amp; speakers</span></div><div class="thanks-grid thanks-grid--solo"><div class="thanks-copy"><h2 class="section-title reveal">Made possible<br><span style="white-space:nowrap">together.</span></h2><p class="reveal delay">The Makeathon happened because sponsors put their tools in participants’ hands, judges gave their time to every submission, speakers shared what they know, and 340 people chose to build. Thank you, and thank you to Third Coast Foundry for the room.</p></div></div><ul class="thanks-names reveal" aria-label="Sponsors"><li>Lovable</li><li>Pika</li><li>StoryVerse</li><li>Lovart</li><li>AWS</li><li>SSG Accelerator</li><li>NetMind.AI</li></ul><ul class="thanks-people reveal" aria-label="Community partners"><li>Design Meetup</li><li>Emergences Labs</li><li>UBC UX Hub</li></ul></div></section>
+<section class="quote-section" id="community"><div class="quote-photo"><div class="quote-track"><div class="quote-slide is-current" style="--pos:50% 40%"><img src="ai-design-makeathon-2026/img/demo-room.jpg" alt="Hongyang Liu thanks the sponsors and partners at the end of the Like a Drop presentation, the room watching" loading="lazy"></div></div><div class="quote-content wrap"><h2 class="reveal">The tools are new.<br>So is the community.</h2></div><button type="button" class="background-photo-view" data-lightbox-source=".quote-slide.is-current img" aria-label="Enlarge this photo"><span class="arrow arrow--ne" aria-hidden="true"></span></button></div><div class="events-band"><div class="wrap"><p class="events-intro reveal">FIG Studio connects builders through makeathons, demo days, mixers and smaller conversations.</p><a class="text-link events-more" href="https://luma.com/Fig-studio" target="_blank" rel="noopener noreferrer">See upcoming events on Luma <span class="arrow arrow--ne" aria-hidden="true"></span></a></div></div></section>
+<section class="next pad-y" id="next"><div class="wrap"><div class="section-label"><span class="mono">06 / The next partnership</span><span class="mono">An invitation to build with FIG</span></div><div class="next-intro"><h2 class="section-title reveal">Put your tools<br>in designers’<br>hands.</h2><p class="reveal delay">Help make the next Makeathon possible. We’re seeking partners across AI design tools, video, compute and education to support future FIG Studio programs.<br><br>Start with the outcome that matters to your team. We can shape the format and scope together.</p></div><p class="proposal-label mono">Proposed partnership directions</p>
+<details class="opportunity" open><summary><span class="num">01</span><h3>Own a track.</h3><span class="format">Makeathons</span><span class="plus" aria-hidden="true">+</span></summary><div class="opportunity-content"><p><b>Contribute:</b> Product credits, a challenge brief and prizes for a track built around your tool.</p><p><b>Shape together:</b> The brief, workshops and office hours with your team, and a post-event summary of participation and submitted work.</p></div></details>
+<details class="opportunity"><summary><span class="num">02</span><h3>Back the stage.</h3><span class="format">Winners demos</span><span class="plus" aria-hidden="true">+</span></summary><div class="opportunity-content"><p><b>Contribute:</b> Event funding, a venue or awards for a night where winning teams show their work in person.</p><p><b>Shape together:</b> Partner remarks, an award in your name and introductions to interested, consenting teams.</p></div></details>
+<details class="opportunity"><summary><span class="num">03</span><h3>Frame the debate.</h3><span class="format">Panels &amp; workshops</span><span class="plus" aria-hidden="true">+</span></summary><div class="opportunity-content"><p><b>Contribute:</b> Speakers, a point of view and support for a session on a question your team cares about.</p><p><b>Shape together:</b> The topic, the speakers and a short recap of the discussion for the community.</p></div></details>
+<details class="opportunity"><summary><span class="num">04</span><h3>Reach campuses.</h3><span class="format">University programs</span><span class="plus" aria-hidden="true">+</span></summary><div class="opportunity-content"><p><b>Contribute:</b> Support for design and HCI students: learning access, judges or campus events.</p><p><b>Shape together:</b> Which schools and programs to reach, and how students meet your team.</p></div></details>
+<p class="next-note">Future formats and deliverables are proposals. Timing, scope and sponsorship commitments will be agreed with each partner.</p></div></section>
+<section class="closing" id="contact"><div class="closing-inner wrap"><span class="mono">Let’s shape the next chapter.</span><h2 class="reveal">Back the designers.<br>Build with FIG.</h2><div class="closing-bottom"><p>Tell us which part of the design<br>community your team wants to support.</p><a class="contact-link" href="mailto:contact@figstudio.vc?subject=FIG%20Studio%20%E2%80%94%20Partnership%20conversation">contact@figstudio.vc <span class="arrow arrow--ne" aria-hidden="true"></span></a></div></div></section>
+</main>
+<footer class="footer wrap"><span>© 2026 FIG Studio · FIG AI Design Makeathon 2026</span><div class="footer-actions"><a href="#top">Back to top <span class="arrow arrow--up" aria-hidden="true"></span></a></div></footer>
+<dialog id="lightbox" aria-label="Event photo viewer"><div class="lightbox-toolbar"><span>FIG Studio / AI Design Makeathon</span><button id="close-lightbox" aria-label="Close enlarged photo">Close ×</button></div><img class="lightbox-image" alt=""><p class="lightbox-caption"></p></dialog>
+<script>
+(()=>{'use strict';const fmt=n=>Number(n).toLocaleString('en-US');
+const root=document.documentElement,body=document.body,nav=document.getElementById('nav'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let paused=reduce.matches;
+function setMotion(value){paused=value;body.classList.toggle('paused',value);if(value)document.querySelectorAll('[data-count]').forEach(x=>x.textContent=fmt(x.dataset.count))}
+setMotion(paused);reduce.addEventListener('change',e=>setMotion(e.matches));
+if('IntersectionObserver' in window){root.classList.add('js-motion');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));const nums=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;nums.unobserve(e.target);if(paused)return;const el=e.target,target=Number(el.dataset.count);let start;function tick(t){if(paused){el.textContent=fmt(target);return}if(!start)start=t;const k=Math.min((t-start)/1050,1);el.textContent=fmt(Math.round(target*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)}),{threshold:.7});document.querySelectorAll('[data-count]').forEach(el=>nums.observe(el))}
+const pg=document.getElementById('progress'),pgSegs=[...pg.querySelectorAll('.pg-base .pg-seg')],pgFillSegs=[...pg.querySelectorAll('.pg-fill .pg-seg')],pgFill=pg.querySelector('.pg-fill');
+let pgTops=[],pgDoc=1,pgLab=[],pgW=[],pgCur=0,pgHov=-1;
+function pgMeasure(){pgDoc=root.scrollHeight;pgTops=pgSegs.map((a,i)=>i?document.getElementById(a.dataset.target).getBoundingClientRect().top+scrollY:0);
+  pgLab=pgSegs.map(a=>Math.ceil(a.querySelector('b').offsetWidth+a.querySelector('span').scrollWidth+24+8));
+  pgSegs.forEach(a=>{a.title=a.textContent.replace(/\s+/g,' ').trim()});pgLayout()}
+/* Segment widths follow section heights; while the map is open, the hovered and the current section grow to show their full name and the rest give up the space. */
+function pgLayout(){const W=pg.clientWidth,open=pg.classList.contains('open'),n=pgSegs.length,nat=pgTops.map((t,i)=>((pgTops[i+1]??pgDoc)-t)/pgDoc*W),grow=new Set();
+  if(open){grow.add(pgCur);if(pgHov>=0)grow.add(pgHov)}
+  let fixed=0,free=0;pgW=nat.slice();grow.forEach(i=>{pgW[i]=Math.max(nat[i],pgLab[i]);fixed+=pgW[i]});
+  for(let i=0;i<n;i++)if(!grow.has(i))free+=nat[i];
+  const k=free?Math.max(0,W-fixed)/free:0;for(let i=0;i<n;i++)if(!grow.has(i))pgW[i]=nat[i]*k;
+  pgSegs.forEach((a,i)=>{const v='0 0 '+pgW[i]+'px';a.style.flex=pgFillSegs[i].style.flex=v});pgPaint()}
+let pgF=0,pgI=0;
+function pgPaint(){let before=0;for(let j=0;j<pgI;j++)before+=pgW[j];const pct=(before+pgF*pgW[pgI])/(pg.clientWidth||1)*100;pgFill.style.clipPath='inset(0 '+(100-pct)+'% 0 0)';pg.setAttribute('aria-valuenow',Math.round(pct))}
+function pgUpdate(){const span=Math.max(1,root.scrollHeight-innerHeight),navH=nav.offsetHeight,t=Math.max(0,Math.min(1,scrollY/span)),ref=scrollY+navH+t*(innerHeight-navH);
+  let i=pgTops.length-1;while(i>0&&pgTops[i]>ref)i--;const end=pgTops[i+1]??pgDoc;pgF=Math.max(0,Math.min(1,(ref-pgTops[i])/Math.max(1,end-pgTops[i])));pgI=i;
+  if(i!==pgCur){pgCur=i;pgLayout()}else pgPaint()}
+/* The map stays a thin line until the reader scrolls; it opens while scrolling and folds back 5 s after scrolling stops.
+   On devices with a real pointer it also opens on hover. Touch "hover" is ignored, so a tap never leaves it stuck open. */
+const pgHover=matchMedia('(hover:hover) and (pointer:fine)');let pgT=0;
+function pgOpen(){if(!pg.classList.contains('open')){pg.classList.add('open');pgLayout()}}
+function pgClose(){if((pgHover.matches&&pg.matches(':hover'))||pg.contains(document.activeElement))return;pgHov=-1;if(pg.classList.contains('open')){pg.classList.remove('open');pgLayout()}}
+function pgKick(){pgOpen();clearTimeout(pgT);pgT=setTimeout(pgClose,5000)}
+pg.addEventListener('mouseenter',()=>{if(pgHover.matches){clearTimeout(pgT);pgOpen()}});
+pg.addEventListener('mouseleave',()=>{if(!pgHover.matches)return;pgHov=-1;clearTimeout(pgT);pgClose();pgLayout()});
+pg.addEventListener('mouseover',e=>{if(!pgHover.matches)return;const a=e.target.closest('.pg-base .pg-seg');const k=a?pgSegs.indexOf(a):-1;if(k!==pgHov){pgHov=k;pgLayout()}});
+pg.addEventListener('focusin',e=>{pg.classList.add('open');const k=pgSegs.indexOf(e.target.closest('.pg-seg'));if(k>=0)pgHov=k;pgLayout()});
+pg.addEventListener('focusout',()=>{setTimeout(pgClose,0)});
+pg.addEventListener('click',e=>{const l=e.target.closest('a');if(l)l.blur()});
+addEventListener('load',()=>{pgMeasure();pgUpdate()});addEventListener('resize',()=>{pgMeasure();pgUpdate()});
+let scheduled=false;function onScroll(){scheduled=false;pgUpdate();nav.classList.toggle('scrolled',scrollY>10)}
+addEventListener('scroll',()=>{pgKick();if(!scheduled){scheduled=true;requestAnimationFrame(onScroll)}},{passive:true});pgMeasure();onScroll();
+const menuBtn=document.querySelector('.nav-toggle'),menuNav=document.getElementById('nav');
+function setMenu(open){menuNav.classList.toggle('open',open);menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu')}
+menuBtn.addEventListener('click',()=>setMenu(!menuNav.classList.contains('open')));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menuNav.classList.contains('open')){setMenu(false);menuBtn.focus()}});
+addEventListener('click',e=>{if(menuNav.classList.contains('open')&&!menuNav.contains(e.target))setMenu(false)});
+menuNav.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+matchMedia('(min-width:601px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+
+const dialog=document.querySelector('#lightbox'),large=document.querySelector('.lightbox-image'),caption=document.querySelector('.lightbox-caption');
+function enlarge(src,alt){large.src=src;large.alt=alt;caption.textContent=alt;dialog.showModal()}
+document.querySelectorAll('[data-lightbox]').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');enlarge(im.src,im.alt)}));
+document.querySelectorAll('[data-lightbox-source]').forEach(b=>b.addEventListener('click',()=>{const im=document.querySelector(b.dataset.lightboxSource);if(im)enlarge(im.src,im.alt)}));
+document.querySelector('#close-lightbox').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
+})();
+</script>
+<script src="/assets/events.js" defer></script>
+<script src="/assets/contact.js" defer></script>
+</body>
+</html>
