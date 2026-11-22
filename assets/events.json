@@ -1,12 +1,12 @@
 [
   {
-    "title": "FIG AI Design Makeathon 2026",
-    "when": "November 7–11, 2026 · Winner Demo + Mixer Nov 16",
-    "short": "Nov 7–11",
-    "where": "Online · San Francisco",
-    "ends": "2026-11-16",
-    "blurb": "Five days of building AI products, films and brands online, then a Winner Demo + Mixer in San Francisco.",
-    "href": "/events/ai-design-makeathon-2026",
+    "title": "Fig AI Design Student Makeathon 2026",
+    "when": "November 7–9, 2026",
+    "short": "Nov 7–9",
+    "where": "Online",
+    "ends": "2026-11-09",
+    "blurb": "Three days for design students to turn AI problems into working prototypes.",
+    "href": "https://events.figstudio.vc/e/fig-ai-design-makeathon-2026",
     "img": "/events/ai-design-makeathon/img/cover.jpg",
     "imgAlt": "Makeathon cover: November 7 to 11, hosted by Fig with Lovable, StoryVerse, Pika, AWS, Lovart and SSG Accelerator"
   },
