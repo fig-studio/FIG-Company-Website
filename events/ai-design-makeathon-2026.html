@@ -644,6 +644,15 @@ nav{background:var(--white)}
 .metric-grid--four{grid-template-columns:repeat(4,1fr)}@media (max-width:1100px){.metric-grid--four{grid-template-columns:1fr 1fr;row-gap:36px}}@media (max-width:600px){.metric-grid--four{grid-template-columns:1fr}}.metric small a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .thanks-names--three{grid-template-columns:repeat(3,1fr)}
 @media(max-width:760px){.thanks-names--three{grid-template-columns:1fr 1fr}}
+
+/* Contrast on light grounds (WCAG AA) */
+.opportunity summary .num{color:#66676b}
+.next-note{color:#66676b}
+.project-section .platform-phase{color:var(--accent-blue-deep)}
+.project-section .speakers .step{color:#5f6064}
+.project-section .speakers p{color:#4a4b4f}
+.project-section .speakers li:not(:first-child){border-left-color:rgba(34,35,38,.14)}
+@media(max-width:760px){.project-section .speakers li{border-left-color:rgba(34,35,38,.14)!important}}
 </style>
 </head>
 <body>
