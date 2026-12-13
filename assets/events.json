@@ -1,12 +1,23 @@
 [
   {
+    "title": "AI Infra Innovation Night",
+    "when": "November 17, 2026",
+    "short": "Nov 17",
+    "where": "Palo Alto",
+    "ends": "2026-11-17",
+    "blurb": "A curated evening on inference optimization: a Confluent keynote and three expert panels.",
+    "href": "/events/ai-infra-night-2026",
+    "img": "/events/ai-infra-night-2026/img/poster.jpg",
+    "imgAlt": "Poster for FIG Forum 2026: AI Infra Innovation Night, Tuesday November 17, 4:30 to 8:30 PM"
+  },
+  {
     "title": "Fig AI Design Student Makeathon 2026",
-    "when": "November 7–9, 2026",
-    "short": "Nov 7–9",
-    "where": "Online",
-    "ends": "2026-11-09",
-    "blurb": "Three days for design students to turn AI problems into working prototypes.",
-    "href": "https://events.figstudio.vc/e/fig-ai-design-makeathon-2026",
+    "when": "November 7–16, 2026",
+    "short": "Nov 7–16",
+    "where": "Online + San Francisco",
+    "ends": "2026-11-16",
+    "blurb": "Five days of building AI products, films and brands online, then a Winner Demo and panel in San Francisco.",
+    "href": "/events/ai-design-makeathon-2026",
     "img": "/events/ai-design-makeathon/img/cover.jpg",
     "imgAlt": "Makeathon cover: November 7 to 11, hosted by Fig with Lovable, StoryVerse, Pika, AWS, Lovart and SSG Accelerator"
   },
