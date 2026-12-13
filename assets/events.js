@@ -6,9 +6,11 @@
  * (events.figstudio.vc), which reads the same file. That is why it is a JSON
  * file rather than a list in this script: one list, two sites.
  *
- * Upcoming or past is worked out from `ends`, so an event moves from
- * "Upcoming" to "Past" on its own the day after it ends; nothing needs
- * editing when that happens.
+ * Upcoming, ongoing or past is worked out from `starts` (optional; a
+ * one-day event can leave it out) and `ends`, so an event moves from
+ * "Upcoming" to "Ongoing" to "Recap" on its own; nothing needs editing
+ * when that happens. Each menu item and tile carries that status as a
+ * label after the date.
  *
  * `img` is the event's own poster, the image it was promoted with. Posters are
  * square, and the tiles and the menu's thumbnails are cut square to match.
@@ -34,6 +36,16 @@
       return new Date(e.ends + 'T23:59:59') < new Date();
     }
     function isExternal(e) { return /^https?:/.test(e.href); }
+    // Ongoing from the start of its first day; Recap once it has a page on
+    // this site, Ended while it still points at the platform.
+    function status(e) {
+      if (isPast(e)) return isExternal(e) ? 'Ended' : 'Recap';
+      return new Date((e.starts || e.ends) + 'T00:00:00') <= new Date() ? 'Ongoing' : 'Upcoming';
+    }
+    function tag(e, cls) {
+      var st = status(e);
+      return el('span', cls + ' is-' + st.toLowerCase(), st);
+    }
 
     var upcoming = EVENTS.filter(function (e) { return !isPast(e); })
       .sort(function (a, b) { return a.ends < b.ends ? -1 : 1; });
@@ -114,7 +126,11 @@
           a.appendChild(thumb);
           var text = el('span', 'nav-dd-text');
           text.appendChild(el('span', 'nav-dd-title', e.title));
-          text.appendChild(el('span', 'nav-dd-meta', e.short + ' · ' + e.where));
+          var meta = el('span', 'nav-dd-meta');
+          meta.appendChild(document.createTextNode(e.short));
+          meta.appendChild(tag(e, 'nav-dd-tag'));
+          meta.appendChild(document.createTextNode(e.where));
+          text.appendChild(meta);
           a.appendChild(text);
           a.addEventListener('mouseenter', function () { show(e, a); });
           a.addEventListener('focus', function () { show(e, a); });
@@ -178,7 +194,7 @@
         a.appendChild(pic);
 
         var body = el('div', 'ev-tile-body');
-        body.appendChild(el('span', 'ev-tile-chip' + (up ? ' is-up' : ''), up ? 'Upcoming' : 'Recap'));
+        body.appendChild(tag(e, 'ev-tile-chip' + (up ? ' is-up' : '')));
         body.appendChild(el('div', 'ev-tile-meta', e.when + ' · ' + e.where));
         body.appendChild(el('h4', 'ev-tile-title', e.title));
         body.appendChild(el('p', 'ev-tile-blurb', e.blurb));
